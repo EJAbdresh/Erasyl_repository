@@ -1,0 +1,6 @@
+{
+  "name": "MySQL AdminPro",
+  "description": "MySQL 8.0 дерекқор серверін, пайдаланушыларды, артықшылықтарды, рөлдерді, ресурстарды және SQL командаларын басқаруға арналған кәсіби әкімшілік платформа.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
